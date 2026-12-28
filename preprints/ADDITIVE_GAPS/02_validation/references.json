@@ -1,0 +1,247 @@
+{
+  "1": {
+    "url": "https://doi.org/10.19086/aic.2026.9",
+    "evidence": {
+      "url": "https://api.crossref.org/works/10.19086/aic.2026.9",
+      "status": 200,
+      "destination": "https://api.crossref.org/works/10.19086/aic.2026.9",
+      "title": [
+        "Clique covers and decompositions of cliques of graphs"
+      ],
+      "year": {
+        "date-parts": [
+          [
+            2026,
+            10,
+            2
+          ]
+        ]
+      },
+      "journal": [
+        "Advances in Combinatorics"
+      ],
+      "pages": null
+    }
+  },
+  "2": {
+    "url": "https://doi.org/10.1017/CBO9781139506748.002",
+    "evidence": {
+      "url": "https://api.crossref.org/works/10.1017/CBO9781139506748.002",
+      "status": 200,
+      "destination": "https://api.crossref.org/works/10.1017/CBO9781139506748.002",
+      "title": [
+        "Graph removal lemmas"
+      ],
+      "year": {
+        "date-parts": [
+          [
+            2013,
+            6,
+            27
+          ]
+        ]
+      },
+      "journal": [
+        "Surveys in Combinatorics 2013"
+      ],
+      "pages": "1-50"
+    }
+  },
+  "3": {
+    "url": "https://doi.org/10.1017/S0963548320000280",
+    "evidence": {
+      "url": "https://api.crossref.org/works/10.1017/S0963548320000280",
+      "status": 200,
+      "destination": "https://api.crossref.org/works/10.1017/S0963548320000280",
+      "title": [
+        "Pseudorandom hypergraph matchings"
+      ],
+      "year": {
+        "date-parts": [
+          [
+            2020,
+            7,
+            22
+          ]
+        ]
+      },
+      "journal": [
+        "Combinatorics, Probability and Computing"
+      ],
+      "pages": "868-885"
+    }
+  },
+  "4": {
+    "url": "https://doi.org/10.4153/CJM-1966-014-3",
+    "evidence": {
+      "url": "https://api.crossref.org/works/10.4153/CJM-1966-014-3",
+      "status": 200,
+      "destination": "https://api.crossref.org/works/10.4153/CJM-1966-014-3",
+      "title": [
+        "The Representation of a Graph by Set Intersections"
+      ],
+      "year": {
+        "date-parts": [
+          [
+            1966
+          ]
+        ]
+      },
+      "journal": [
+        "Canadian Journal of Mathematics"
+      ],
+      "pages": "106-112"
+    }
+  },
+  "5": {
+    "url": "https://arxiv.org/abs/1412.5029",
+    "evidence": {
+      "url": "https://api.crossref.org/works/10.1090/jams/876",
+      "status": 200,
+      "destination": "https://api.crossref.org/works/10.1090/jams/876",
+      "title": [
+        "Long gaps between primes"
+      ],
+      "year": {
+        "date-parts": [
+          [
+            2017,
+            2,
+            23
+          ]
+        ]
+      },
+      "journal": [
+        "Journal of the American Mathematical Society"
+      ],
+      "pages": "65-105"
+    }
+  },
+  "6": {
+    "url": "https://doi.org/10.4007/annals.2011.174.1.17",
+    "evidence": {
+      "url": "https://api.crossref.org/works/10.4007/annals.2011.174.1.17",
+      "status": 200,
+      "destination": "https://api.crossref.org/works/10.4007/annals.2011.174.1.17",
+      "title": [
+        "A new proof of the graph removal lemma"
+      ],
+      "year": {
+        "date-parts": [
+          [
+            2011,
+            7,
+            1
+          ]
+        ]
+      },
+      "journal": [
+        "Annals of Mathematics"
+      ],
+      "pages": "561-579"
+    }
+  },
+  "7": {
+    "url": "https://doi.org/10.1007/s004930050052",
+    "evidence": {
+      "url": "https://api.crossref.org/works/10.1007/s004930050052",
+      "status": 200,
+      "destination": "https://api.crossref.org/works/10.1007/s004930050052",
+      "title": [
+        "Quick Approximation to Matrices and Applications"
+      ],
+      "year": {
+        "date-parts": [
+          [
+            1999,
+            2,
+            1
+          ]
+        ]
+      },
+      "journal": [
+        "Combinatorica"
+      ],
+      "pages": "175-220"
+    }
+  },
+  "8": {
+    "url": "https://doi.org/10.5281/zenodo.24974618",
+    "evidence": {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.24974618",
+      "status": 200,
+      "destination": "https://api.datacite.org/dois/10.5281/zenodo.24974618",
+      "title": [
+        {
+          "title": "Clique partitions above the bipartite threshold - Erdos problem 1017"
+        }
+      ],
+      "year": "2026",
+      "journal": null,
+      "pages": null
+    }
+  },
+  "9": {
+    "url": "https://doi.org/10.1002/(SICI)1098-2418(199603)8:2%3C149::AID-RSA5%3E3.0.CO;2-Y",
+    "evidence": {
+      "url": "https://api.crossref.org/works/10.1002/(SICI)1098-2418(199603)8:2%3C149::AID-RSA5%3E3.0.CO;2-Y",
+      "status": 200,
+      "destination": "https://api.crossref.org/works/10.1002/(SICI)1098-2418(199603)8:2%3C149::AID-RSA5%3E3.0.CO;2-Y",
+      "title": [
+        "A linear programming perspective on the Frankl?R�dl?Pippenger theorem"
+      ],
+      "year": {
+        "date-parts": [
+          [
+            1996,
+            3
+          ]
+        ]
+      },
+      "journal": [
+        "Random Structures and Algorithms"
+      ],
+      "pages": "149-157"
+    }
+  },
+  "10": {
+    "url": "https://pypi.org/project/certo-math/0.41.0/",
+    "evidence": {
+      "url": "https://pypi.org/project/certo-math/0.41.0/",
+      "status": 200,
+      "destination": "https://pypi.org/project/certo-math/0.41.0/"
+    }
+  },
+  "11": {
+    "url": "https://doi.org/10.5281/zenodo.24408988",
+    "evidence": {
+      "url": "https://api.datacite.org/dois/10.5281/zenodo.24408988",
+      "status": 200,
+      "destination": "https://api.datacite.org/dois/10.5281/zenodo.24408988",
+      "title": [
+        {
+          "title": "Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs"
+        }
+      ],
+      "year": "2026",
+      "journal": null,
+      "pages": null
+    }
+  },
+  "12": {
+    "url": "https://www.alphaxiv.org/abs/2612.split-graphs-clique-partition-rounding",
+    "evidence": {
+      "url": "https://www.alphaxiv.org/abs/2612.split-graphs-clique-partition-rounding",
+      "status": 200,
+      "destination": "https://www.alphaxiv.org/abs/2612.split-graphs-clique-partition-rounding"
+    }
+  },
+  "13": {
+    "url": "https://arxiv.org/abs/2608.25233",
+    "evidence": {
+      "url": "https://arxiv.org/abs/2608.25233",
+      "status": 200,
+      "destination": "https://arxiv.org/abs/2608.25233"
+    }
+  }
+}

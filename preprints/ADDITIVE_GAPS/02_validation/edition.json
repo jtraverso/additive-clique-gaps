@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "paragraphs": 327,
+  "notation_items": 941,
+  "display_equations": 88,
+  "references": 13,
+  "pdf": {
+    "en": {
+      "pages": 22,
+      "visible_urls": 16,
+      "links": 18
+    },
+    "es": {
+      "pages": 23,
+      "visible_urls": 16,
+      "links": 18
+    }
+  },
+  "lean_archive": "bfba7b1829ce23be834d40dd35c139bace79317520183873d312037e28794d48",
+  "frozen_files": 249,
+  "intervals": 33,
+  "finite_instances": 9
+}

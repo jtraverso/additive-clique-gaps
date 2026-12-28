@@ -1,0 +1,22 @@
+{
+  "title": "Additive Gaps for Clique Partitions and Covers",
+  "version": "1.0",
+  "doi": "10.5281/zenodo.25716370",
+  "repository": "https://github.com/jtraverso/additive-clique-gaps",
+  "edition": "preprints/ADDITIVE_GAPS",
+  "authors": [
+    {
+      "name": "Juan Pablo Traverso Gianini",
+      "orcid": "0009-0003-6068-4096"
+    }
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "license": [
+    "CC-BY-4.0",
+    "Apache-2.0"
+  ],
+  "audit": "preprints/ADDITIVE_GAPS/02_validation/AUDIT_RESULT.json"
+}

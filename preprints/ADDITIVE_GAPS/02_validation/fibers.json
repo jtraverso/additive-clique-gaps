@@ -1,0 +1,92 @@
+[
+  {
+    "t": 2,
+    "b": 1,
+    "n": 10,
+    "targets": 30,
+    "integral_cover": 15,
+    "fractional_cover": "25/2",
+    "gap": "5/2",
+    "both_decompositions": 20
+  },
+  {
+    "t": 3,
+    "b": 1,
+    "n": 15,
+    "targets": 175,
+    "integral_cover": 75,
+    "fractional_cover": "125/2",
+    "gap": "25/2",
+    "both_decompositions": 100
+  },
+  {
+    "t": 4,
+    "b": 1,
+    "n": 20,
+    "targets": 1000,
+    "integral_cover": 375,
+    "fractional_cover": "625/2",
+    "gap": "125/2",
+    "both_decompositions": 500
+  },
+  {
+    "t": 5,
+    "b": 1,
+    "n": 25,
+    "targets": 5625,
+    "integral_cover": 1875,
+    "fractional_cover": "3125/2",
+    "gap": "625/2",
+    "both_decompositions": 2500
+  },
+  {
+    "t": 2,
+    "b": 2,
+    "n": 20,
+    "targets": 110,
+    "integral_cover": 60,
+    "fractional_cover": "50",
+    "gap": "10",
+    "both_decompositions": 90
+  },
+  {
+    "t": 3,
+    "b": 2,
+    "n": 30,
+    "targets": 1200,
+    "integral_cover": 600,
+    "fractional_cover": "500",
+    "gap": "100",
+    "both_decompositions": 900
+  },
+  {
+    "t": 4,
+    "b": 2,
+    "n": 40,
+    "targets": 13000,
+    "integral_cover": 6000,
+    "fractional_cover": "5000",
+    "gap": "1000",
+    "both_decompositions": 9000
+  },
+  {
+    "t": 2,
+    "b": 3,
+    "n": 30,
+    "targets": 240,
+    "integral_cover": 135,
+    "fractional_cover": "225/2",
+    "gap": "45/2",
+    "both_decompositions": 210
+  },
+  {
+    "t": 3,
+    "b": 3,
+    "n": 45,
+    "targets": 3825,
+    "integral_cover": 2025,
+    "fractional_cover": "3375/2",
+    "gap": "675/2",
+    "both_decompositions": 3150
+  }
+]

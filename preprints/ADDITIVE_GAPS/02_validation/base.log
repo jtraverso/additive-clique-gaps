@@ -1,0 +1,464 @@
+⚠ [1993/2022] Built S66.Trim (77s)
+warning: S66\Trim.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Trim.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Trim.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Trim.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [1994/2022] Built S66.Marks (90s)
+warning: S66\Marks.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Marks.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Marks.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Marks.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Marks.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Marks.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [1996/2023] Built S66.Overlap (91s)
+warning: S66\Overlap.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Overlap.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Overlap.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Overlap.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [1998/2024] Built S66.Intensity (75s)
+warning: S66\Intensity.lean: imports `Mathlib.Algebra.BigOperators.Group.Finset.Piecewise` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2000/2024] Built S66.Entropy (83s)
+warning: S66\Entropy.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Entropy.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Entropy.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Entropy.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Entropy.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Entropy.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Entropy.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2001/2024] Built S66.Trajectory (96s)
+warning: S66\Trajectory.lean: imports `Mathlib.Analysis.SpecialFunctions.Exp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Trajectory.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Trajectory.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Trajectory.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [2002/2024] Built S66.Rounds (120s)
+⚠ [2003/2024] Built S66.Repair (122s)
+warning: S66/Repair.lean:58:8: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [2004/2024] Built S66.Moments (148s)
+⚠ [2005/2024] Built S66.Charge (106s)
+warning: S66/Charge.lean:28:0: automatically included section variable(s) unused in theorem `S66.charge_edges`:
+  [DecidableEq E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2006/2024] Built S66.Height (154s)
+⚠ [2007/2024] Built S66.Filter (162s)
+warning: S66/Filter.lean:58:0: automatically included section variable(s) unused in theorem `S66.union_size`:
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2008/2024] Built S66.Mass (113s)
+warning: S66\Mass.lean: imports `Mathlib.Tactic.Push` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [2009/2025] Built S66.Cut (91s)
+✔ [2011/2029] Built S66.Payoff (99s)
+✔ [2012/2029] Built S66.Refinement (82s)
+⚠ [2013/2029] Built S66.Keys (92s)
+warning: S66\Keys.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Keys.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66/Keys.lean:32:0: automatically included section variable(s) unused in theorem `S66.joint_fibres`:
+  [LinearOrder I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: S66/Keys.lean:48:4: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [2015/2030] Built S66.Score (84s)
+warning: S66/Score.lean:43:36: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: S66/Score.lean:52:4: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: S66/Score.lean:52:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [2016/2030] Built S66.Projection (100s)
+✔ [2019/2031] Built S66.Incidence (90s)
+✔ [2022/2037] Built S66.Slices (103s)
+⚠ [2025/2042] Built S66.Energy (85s)
+warning: S66\Energy.lean: imports `Mathlib.Tactic.Push` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Energy.lean: imports `Mathlib.Tactic.Choose` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [2029/2044] Built S66.Stage (82s)
+✔ [2030/2044] Built S66.Packing (62s)
+⚠ [2412/2452] Built S66.Renumber (129s)
+warning: S66\Renumber.lean: imports `Mathlib.Data.Fintype.EquivFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [2415/2452] Built S66.Discard (148s)
+⚠ [2417/2452] Built S66.Budget (126s)
+warning: S66\Budget.lean: imports `Mathlib.Data.Nat.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2419/2452] Built S66.Physical (86s)
+warning: S66/Physical.lean:103:45: This simp argument is unused:
+  and_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [part, tag, arcColor, he, and_comm, and_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [2420/2452] Built S66.Initial (109s)
+⚠ [2421/2455] Built S66.Separation (154s)
+warning: S66\Separation.lean: imports `Mathlib.Analysis.LocallyConvex.Separation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Separation.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Separation.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [2422/2455] Built S66.Global (125s)
+✔ [2424/2462] Built S66.Resample (128s)
+✔ [2427/2463] Built S66.Factor (111s)
+✔ [2430/2463] Built S66.State (136s)
+⚠ [2447/2478] Built S66.Capacity (138s)
+warning: S66/Capacity.lean:11:0: automatically included section variable(s) unused in theorem `S66.Discard.canonical_cases`:
+  [DecidableEq V]
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: S66/Capacity.lean:18:4: Try this:
+  [apply] rwa [← he.2.1, ← he.2.2]
+
+Note: This linter can be disabled with `set_option linter.tacticAnalysis.rwaSuggestion false`
+warning: S66/Capacity.lean:69:22: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [2448/2478] Built S66.Partition (114s)
+✔ [2449/2478] Built S66.Replacement (175s)
+✔ [2450/2478] Built S66.Local (175s)
+⚠ [2451/2478] Built S66.Window (141s)
+warning: S66/Window.lean:8:0: automatically included section variable(s) unused in theorem `S66.Discard.layer_total`:
+  [Fintype F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2452/2478] Built S66.Bridge (141s)
+✔ [2453/2478] Built S66.Experiment (144s)
+⚠ [2454/2478] Built S66.Count (137s)
+warning: S66/Count.lean:39:0: automatically included section variable(s) unused in theorem `S66.Discard.survivor_experiment`:
+  [Fintype F]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype F] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2455/2478] Built S66.Image (159s)
+warning: S66\Image.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66/Image.lean:65:0: automatically included section variable(s) unused in theorem `S66.Discard.copies_bound`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [2456/2478] Built S66.Deletion (207s)
+⚠ [2457/2478] Built S66.Clique (202s)
+warning: S66/Clique.lean:9:0: automatically included section variable(s) unused in theorem `S66.Discard.matches_mono`:
+  [DecidableEq F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq F] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [2458/2478] Built S66.Size (203s)
+warning: S66\Size.lean: imports `Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66/Size.lean:11:5: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [2459/2478] Built S66.Removal (178s)
+✔ [2460/2478] Built S66.Threshold (180s)
+✔ [2461/2478] Built S66.Profile (102s)
+✔ [2462/2478] Built S66.Dual (114s)
+⚠ [2463/2478] Built S66.Degree (112s)
+warning: S66\Degree.lean: imports `Mathlib.Data.Nat.Choose.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: S66\Degree.lean: imports `Mathlib.Data.Finset.Powerset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [2464/2478] Built S66.Pay (106s)
+✔ [2465/2478] Built S66.Grid (150s)
+✔ [2466/2478] Built S66.Comparison (86s)
+✔ [2467/2478] Built S66.Capped (148s)
+✔ [2468/2478] Built S66.Codegree (141s)
+✔ [2469/2478] Built S66.RoundCliques (122s)
+✔ [2470/2478] Built S66.Rates (133s)
+✔ [2471/2478] Built S66.RateHeight (142s)
+⚠ [2472/2478] Built S66.LogStar (655s)
+warning: S66\LogStar.lean: imports `Mathlib.Analysis.Real.Sqrt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [2473/2478] Built S66.Truncate (267s)
+✔ [2474/2478] Built S66.PhysicalGap (146s)
+✔ [2475/2478] Built S66 (61s)
+ℹ [2477/2478] Built Audit (121s)
+info: Audit.lean:3:0: 'S66.low_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:4:0: 'S66.scaled_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:5:0: 'S66.tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:6:0: 'S66.tangent_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:7:0: 'S66.Cell.p_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:8:0: 'S66.Cell.bad_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:9:0: 'S66.Cell.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:10:0: 'S66.Cell.gain_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:11:0: 'S66.Cell.gain_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:12:0: 'S66.choose_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:13:0: 'S66.cut_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:14:0: 'S66.cut_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:15:0: 'S66.Kernel.submass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:16:0: 'S66.cut_refine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:17:0: 'S66.prod_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:18:0: 'S66.prod_or_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:19:0: 'S66.eq146' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:20:0: 'S66.replace_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:21:0: 'S66.eq146_of_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:22:0: 'S66.lost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:23:0: 'S66.filter_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:24:0: 'S66.union_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:25:0: 'S66.cell_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:26:0: 'S66.charge_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:27:0: 'S66.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:28:0: 'S66.eq147' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:29:0: 'S66.refinement_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:30:0: 'S66.Slices.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:31:0: 'S66.mass_of_slices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:32:0: 'S66.entropy_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:33:0: 'S66.tower_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:34:0: 'S66.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:35:0: 'S66.cubic_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:36:0: 'S66.parts_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:37:0: 'S66.count_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:38:0: 'S66.maximal_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:39:0: 'S66.far_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:40:0: 'S66.deletion_of_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:41:0: 'S66.repair_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:42:0: 'S66.repair_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:43:0: 'S66.repair_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:44:0: 'S66.scarce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:45:0: 'S66.fibre_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:46:0: 'S66.avg_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:47:0: 'S66.avg_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:48:0: 'S66.avg_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:49:0: 'S66.block_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:50:0: 'S66.block_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:51:0: 'S66.block_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:52:0: 'S66.common_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:53:0: 'S66.score_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:54:0: 'S66.adjust_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:55:0: 'S66.rectangle_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:56:0: 'S66.keys_row' depends on axioms: [propext]
+info: Audit.lean:57:0: 'S66.keys_col' depends on axioms: [propext]
+info: Audit.lean:58:0: 'S66.joint_fibres' depends on axioms: [propext]
+info: Audit.lean:59:0: 'S66.labels_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:60:0: 'S66.joint_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:61:0: 'S66.score_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:62:0: 'S66.projection_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:63:0: 'S66.split_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:64:0: 'S66.split_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:65:0: 'S66.energy_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:66:0: 'S66.sqMass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:67:0: 'S66.weak_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:68:0: 'S66.avg_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:69:0: 'S66.block_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:70:0: 'S66.avg_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:71:0: 'S66.cut_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:72:0: 'S66.common_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:73:0: 'S66.colored_refinement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:74:0: 'S66.block_relabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:75:0: 'S66.compact_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:76:0: 'S66.iterated_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:77:0: 'S66.Discard.arcs_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:78:0: 'S66.Discard.arc_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:79:0: 'S66.Discard.in_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:80:0: 'S66.Discard.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:81:0: 'S66.Discard.row_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:82:0: 'S66.Discard.internal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:83:0: 'S66.Discard.tiny_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:84:0: 'S66.Discard.incident_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:85:0: 'S66.Discard.small_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:86:0: 'S66.Discard.reverse_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:87:0: 'S66.Discard.thin_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:88:0: 'S66.Discard.physical_filter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:89:0: 'S66.Discard.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:90:0: 'S66.consecutive_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:91:0: 'S66.initial_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:92:0: 'S66.avg_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:93:0: 'S66.block_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:94:0: 'S66.block_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:95:0: 'S66.area_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:96:0: 'S66.cell_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:97:0: 'S66.cell_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:98:0: 'S66.cell_bad_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:99:0: 'S66.Discard.arc_sym' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:100:0: 'S66.Discard.layer_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:101:0: 'S66.Discard.tag_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:102:0: 'S66.Discard.actual_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:103:0: 'S66.Discard.actual_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:104:0: 'S66.avg_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:105:0: 'S66.block_parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:106:0: 'S66.rect_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:107:0: 'S66.rect_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:108:0: 'S66.rect_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:109:0: 'S66.share_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:110:0: 'S66.share_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:111:0: 'S66.Discard.global_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:112:0: 'S66.Discard.canonical_cases' depends on axioms: [propext]
+info: Audit.lean:113:0: 'S66.Discard.swap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:114:0: 'S66.Discard.canonical_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:115:0: 'S66.Discard.actual_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:116:0: 'S66.Discard.canonical_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:117:0: 'S66.Discard.local_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:118:0: 'S66.Discard.layer_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:119:0: 'S66.Discard.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:120:0: 'S66.Discard.inherit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:121:0: 'S66.Discard.initial_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:122:0: 'S66.Discard.next_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:123:0: 'S66.Discard.deletion_of_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:124:0: 'S66.Tuples.mem_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:125:0: 'S66.Tuples.box_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:126:0: 'S66.Tuples.resample' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:127:0: 'S66.Tuples.resample_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:128:0: 'S66.Tuples.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:129:0: 'S66.Tuples.low_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:130:0: 'S66.Tuples.resampled_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:131:0: 'S66.Tuples.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:132:0: 'S66.Tuples.pair_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:133:0: 'S66.Tuples.hybrid_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:134:0: 'S66.Discard.actual_bad_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:135:0: 'S66.Discard.bad_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:136:0: 'S66.Discard.experiment_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:137:0: 'S66.Discard.tuple_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:138:0: 'S66.Discard.survivor_experiment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:139:0: 'S66.Discard.deletion_of_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:140:0: 'S66.Discard.domains_pop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:141:0: 'S66.Discard.domains_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:142:0: 'S66.Discard.owner_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:143:0: 'S66.Discard.tuple_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:144:0: 'S66.Discard.image_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:145:0: 'S66.Discard.copies_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:146:0: 'S66.Discard.box_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:147:0: 'S66.Discard.count_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:148:0: 'S66.Discard.matches_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:149:0: 'S66.Discard.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:150:0: 'S66.Discard.clique_removal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:151:0: 'S66.double_power' depends on axioms: [propext]
+info: Audit.lean:152:0: 'S66.first_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:153:0: 'S66.initial_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:154:0: 'S66.Discard.removal145' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:155:0: 'S66.Discard.both_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:156:0: 'S66.Discard.pair_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:157:0: 'S66.Discard.price_twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:158:0: 'S66.Discard.pair_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:159:0: 'S66.Discard.profile_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:160:0: 'S66.Discard.profile_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:161:0: 'S66.Discard.triangle_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:162:0: 'S66.Discard.order_scarcity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:163:0: 'S66.Discard.dual_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:164:0: 'S66.Discard.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:165:0: 'S66.Discard.price_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:166:0: 'S66.Discard.palette_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:167:0: 'S66.Discard.triangle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:168:0: 'S66.Discard.capped_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:169:0: 'S66.Discard.weak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:170:0: 'S66.Discard.clip_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:171:0: 'S66.Discard.price_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:172:0: 'S66.LP.upper_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:173:0: 'S66.LP.upper_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:174:0: 'S66.LP.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:175:0: 'S66.LP.prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:176:0: 'S66.Discard.capped_prices' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:177:0: 'S66.Discard.compare_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:178:0: 'S66.Discard.compare_optima' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:179:0: 'S66.Discard.triple_load' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:180:0: 'S66.Discard.row_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:181:0: 'S66.Discard.pair_codegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:182:0: 'S66.Round.overlap_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:183:0: 'S66.Round.star_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:184:0: 'S66.Round.cover_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:185:0: 'S66.Round.shared_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:186:0: 'S66.Round.incident_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:187:0: 'S66.Round.cut_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:188:0: 'S66.Round.cut_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:189:0: 'S66.Round.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:190:0: 'S66.Round.trajectory' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:191:0: 'S66.Round.law_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:192:0: 'S66.Round.avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:193:0: 'S66.Round.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:194:0: 'S66.Round.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:195:0: 'S66.Round.first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:196:0: 'S66.Round.second_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:197:0: 'S66.Round.centered_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:198:0: 'S66.Round.centered_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:199:0: 'S66.Round.mean_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:200:0: 'S66.Round.expected_overload' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:201:0: 'S66.Round.accepted_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:202:0: 'S66.Round.live_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:203:0: 'S66.Round.expected_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:204:0: 'S66.Round.intensity_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:205:0: 'S66.Round.mass_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:206:0: 'S66.Round.common_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:207:0: 'S66.Round.touches' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:208:0: 'S66.Round.picked_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:209:0: 'S66.Round.picked_disjoint_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:210:0: 'S66.Round.marks_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:211:0: 'S66.Round.incident_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:212:0: 'S66.Round.neighborhood_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:213:0: 'S66.Round.expected_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:214:0: 'S66.Round.physical_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:215:0: 'S66.Round.live_codegree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:216:0: 'S66.Round.live_matching' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:217:0: 'S66.Round.advance_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:218:0: 'S66.Round.active_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:219:0: 'S66.Round.direct_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:220:0: 'S66.Discard.round_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:221:0: 'S66.Discard.finite_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:222:0: 'S66.Discard.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:223:0: 'S66.Discard.cap_room' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:224:0: 'S66.Discard.finite_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:225:0: 'S66.Discard.threshold_of_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:226:0: 'S66.Discard.edge_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:227:0: 'S66.Discard.budget896' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:228:0: 'S66.Discard.transfer896' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:229:0: 'S66.Discard.two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:230:0: 'S66.Discard.threshold_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:231:0: 'S66.Discard.base_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:232:0: 'S66.Discard.base_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:233:0: 'S66.Discard.height_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:234:0: 'S66.Discard.size_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:235:0: 'S66.Discard.tower_covers' depends on axioms: [propext]
+info: Audit.lean:236:0: 'S66.Discard.star_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:237:0: 'S66.Discard.rounding_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:238:0: 'S66.Discard.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:239:0: 'S66.Discard.truncated896' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:240:0: 'SimpleGraph.mem_cliqueSets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:241:0: 'SimpleGraph.exists_isCliquePartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:242:0: 'SimpleGraph.cliquePartitionNumber_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:243:0: 'SimpleGraph.exists_isCliquePartition_card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:244:0: 'SimpleGraph.le_cliquePartitionNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:245:0: 'SimpleGraph.cliquePartitionNumber_eq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:246:0: 'SimpleGraph.exists_isCliquePartition_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:247:0: 'SimpleGraph.cliquePartitionNumber_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:248:0: 'SimpleGraph.exists_isCliquePartition_card_eq_edgeFinset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:249:0: 'SimpleGraph.IsCliquePartition.subset_cliqueSets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:250:0: 'SimpleGraph.fracCliquePartitionNumber_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:251:0: 'SimpleGraph.IsFracCliquePartition.sum_cliqueSets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:252:0: 'SimpleGraph.IsCliquePartition.isFracCliquePartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:253:0: 'SimpleGraph.fracCliquePartitionNumber_le_cliquePartitionNumber' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Audit.lean:254:0: 'SimpleGraph.nonempty_fracCliquePartition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:255:0: 'SimpleGraph.le_fracCliquePartitionNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:256:0: 'SimpleGraph.fracCliquePartitionNumber_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:257:0: 'SimpleGraph.fracCliquePartitionNumber_eq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:258:0: 'S66.Discard.erase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:259:0: 'S66.Discard.large_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:260:0: 'S66.Discard.extend_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:261:0: 'S66.Discard.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:262:0: 'S66.Discard.orient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:263:0: 'S66.Discard.finish_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:264:0: 'S66.Discard.fractional_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Audit.lean:265:0: 'S66.Discard.universal896' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2478 jobs).
