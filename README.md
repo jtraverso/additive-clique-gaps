@@ -8,6 +8,9 @@ Juan Pablo Traverso Gianini · Preprint 1.0 · December 28, 2026
 | Español | [Leer](preprints/ADDITIVE_GAPS/01_manuscript/gaps-es.pdf) | [LaTeX](preprints/ADDITIVE_GAPS/01_manuscript/gaps-es.tex) | [Markdown](preprints/ADDITIVE_GAPS/01_manuscript/gaps-es.md) |
 
 **DOI** [https://doi.org/10.5281/zenodo.25716370](https://doi.org/10.5281/zenodo.25716370)  
+
+**alphaXiv** [https://www.alphaxiv.org/abs/2612.additive-gaps-clique-partitions-covers](https://www.alphaxiv.org/abs/2612.additive-gaps-clique-partitions-covers)
+
 **Repository** [https://github.com/jtraverso/additive-clique-gaps](https://github.com/jtraverso/additive-clique-gaps)
 
 ## Results

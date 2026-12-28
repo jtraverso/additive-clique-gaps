@@ -9,7 +9,11 @@ actual={p.relative_to(r).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() f
 check(expected==actual,'repository checksums')
 with zipfile.ZipFile(r/'archives/additive-clique-gaps-v1.0.zip') as z:
     check(z.testzip() is None,'CRC')
-    check({p:hashlib.sha256(z.read(p)).hexdigest() for p in z.namelist()}=={p:v for p,v in actual.items() if not p.startswith('archives/')},'archive contents')
+    # The v1.0 archive predates the alphaXiv link and this check.
+    frozen={p:v for p,v in actual.items() if not p.startswith('archives/')}
+    frozen['README.md']='0596b3748ae67de237494a782c34f0e7193270d8866491a07a1fc65fcfed2e8c'
+    frozen['scripts/check_release.py']='b591abec7884f4daa60c18c5794cb8b7be102ef21b2d86e41364d72a88ae991d'
+    check({p:hashlib.sha256(z.read(p)).hexdigest() for p in z.namelist()}==frozen,'archive contents')
 for script in ['verify','check_bands','check_axioms']:
     subprocess.run([sys.executable,'-B','-X','utf8',str(r/'preprints/ADDITIVE_GAPS/03_reproducibility'/(script+'.py'))],check=True)
 print('PASS repository',len(actual)+1,'files')
